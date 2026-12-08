@@ -124,7 +124,11 @@ rejection, registration validation, rate limiting, least-privilege database role
 integration isolation, private media handling, and recommendation resource bounds.
 Do not expose this development checkpoint as a production service.
 
-The [roadmap](docs/ROADMAP.md), [engineering principles](docs/ENGINEERING_PRINCIPLES.md),
+This README is the current summary of the implementation published on `main`. The
+[roadmap](docs/ROADMAP.md) is a planning document that preserves a historical feature
+checklist; its unchecked boxes should not be treated as a live inventory of current
+functionality. Use the implemented-scope section above as the reference for what this
+published checkpoint currently provides. The [engineering principles](docs/ENGINEERING_PRINCIPLES.md)
 and [contributor instructions](AGENTS.md) describe the next review gates. Milestone
 reports retain their original dated context and may describe superseded local
 processes, counts, or blockers.
